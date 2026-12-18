@@ -31,6 +31,7 @@ Short case studies of what I've built and designed, with the problem, how it wor
 | **[AI RFP review assistant](https://github.com/HemanthKumar-Polineni/ai-automation-case-studies/tree/main/02-ai-rfp-review-assistant)** | Requirements with exact source quotes, a compliance matrix, and drafts from approved content only (design) |
 | **[Outlook AI email triage](https://github.com/HemanthKumar-Polineni/ai-automation-case-studies/tree/main/03-outlook-ai-email-triage)** | Rules, Power Automate and AI to flag urgent email for an out-of-office mailbox (design) |
 | **[Work-queue browser bot](https://github.com/HemanthKumar-Polineni/ai-automation-case-studies/tree/main/04-work-queue-browser-bot)** | Playwright bot that reads scores, applies a rule table and writes results back through an API |
+| **[VJump Chrome extension](https://github.com/HemanthKumar-Polineni/ai-automation-case-studies/tree/main/05-vjump-chrome-extension)** | Every account, chat and ticket one jump away, with on-device AI replies and screen-share privacy, on Mac and Windows |
 
 ---
 
